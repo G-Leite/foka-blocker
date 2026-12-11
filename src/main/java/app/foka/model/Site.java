@@ -1,4 +1,5 @@
 package app.foka.model;
 
-public class Site {
-}
+import java.time.LocalDate;
+
+public record Site (String dominio, LocalDate adicionadoEm){}
