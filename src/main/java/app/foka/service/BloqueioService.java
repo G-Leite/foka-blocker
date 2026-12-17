@@ -17,13 +17,13 @@ public class BloqueioService {
     public synchronized void ligar (List<String> dominios) throws IOException{
         Vigia.iniciar(); //antes do block
         hosts.aplicar(dominios);
-        Comandos.executar()
+        Comandos.executar("ipconfig", "/flushdns");
     }
 
     public synchronized boolean desligar() throws IOException{
         if (!hosts.temBloqueio()) return false;
         hosts.remover();
-        Comandos.executar("ipconfig", "flushdns");
+        Comandos.executar("ipconfig", "/flushdns");
         return true;
     }
 
