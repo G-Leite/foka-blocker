@@ -1,4 +1,4 @@
-package app.foka.model;
+package app.foka.model.foka.model;
 
 import java.net.IDN;
 import java.util.Locale;

@@ -1,8 +1,8 @@
-package app.foka.service;
+package app.foka.model.foka.service;
 
-import app.foka.system.ArquivoHosts;
-import app.foka.system.Comandos;
-import app.foka.system.Vigia;
+import app.foka.model.foka.system.ArquivoHosts;
+import app.foka.model.foka.system.Comandos;
+import app.foka.model.foka.system.Vigia;
 import java.io.IOException;
 import java.util.List;
 

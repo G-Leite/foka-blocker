@@ -1,4 +1,4 @@
-package app.foka.system;
+package app.foka.model.foka.system;
 
 import java.io.IOException;
 import java.nio.file.Files;

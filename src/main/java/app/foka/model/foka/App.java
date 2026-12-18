@@ -1,11 +1,11 @@
-package app.foka;
+package app.foka.model.foka;
 
-import app.foka.repository.SiteRepository;
-import app.foka.service.BloqueioService;
-import app.foka.system.ArquivoHosts;
-import app.foka.system.Pastas;
-import app.foka.ui.Alertas;
-import app.foka.ui.TelaPrincipal;
+import app.foka.model.foka.repository.SiteRepository;
+import app.foka.model.foka.service.BloqueioService;
+import app.foka.model.foka.system.ArquivoHosts;
+import app.foka.model.foka.system.Pastas;
+import app.foka.model.foka.ui.Alertas;
+import app.foka.model.foka.ui.TelaPrincipal;
 import java.io.IOException;
 import java.nio.channels.FileChannel;
 import java.nio.file.Path;

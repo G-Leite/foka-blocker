@@ -1,6 +1,6 @@
-package app.foka.repository;
+package app.foka.model.foka.repository;
 
-import app.foka.model.Site;
+import app.foka.model.foka.model.Site;
 import java.nio.file.Path;
 import java.sql.*;
 import java.time.LocalDate;

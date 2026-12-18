@@ -1,10 +1,10 @@
-package app.foka.ui;
+package app.foka.model.foka.ui;
 
-import app.foka.model.Dominios;
-import app.foka.model.Site;
-import app.foka.repository.SiteRepository;
-import app.foka.service.BloqueioService;
-import app.foka.system.Inicializacao;
+import app.foka.model.foka.model.Dominios;
+import app.foka.model.foka.model.Site;
+import app.foka.model.foka.repository.SiteRepository;
+import app.foka.model.foka.service.BloqueioService;
+import app.foka.model.foka.system.Inicializacao;
 import java.io.IOException;
 import java.sql.SQLException;
 import java.time.LocalDate;

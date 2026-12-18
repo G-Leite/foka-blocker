@@ -1,6 +1,6 @@
-package app.foka.system;
+package app.foka.model.foka.system;
 
-import app.foka.model.Dominios;
+import app.foka.model.foka.model.Dominios;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.*;

@@ -1,4 +1,4 @@
-package app.foka.ui;
+package app.foka.model.foka.ui;
 
 import javafx.scene.control.Alert;
 
