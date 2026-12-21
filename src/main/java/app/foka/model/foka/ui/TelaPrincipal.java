@@ -192,7 +192,7 @@ public class TelaPrincipal extends VBox {
         Hyperlink contato = new Hyperlink("Contato");
         contato.setOnAction(e -> abrirContato.run());
 
-        HBox rodape = new HBox(8, new Label("v0.1.0 |"), new Label("Créditos: Guilherme F. Leite |"), contato);
+        HBox rodape = new HBox(8, new Label("v0.1.0-beta.1 |"), new Label("Créditos: Guilherme F. Leite |"), contato);
         rodape.setAlignment(Pos.CENTER);
         return rodape;
     }

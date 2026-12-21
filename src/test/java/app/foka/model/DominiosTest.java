@@ -1,5 +1,7 @@
 package app.foka.model;
 
+import app.foka.model.foka.model.Dominios;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.jupiter.api.Test;

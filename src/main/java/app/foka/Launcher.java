@@ -1,4 +1,4 @@
-package app.foka.model.foka;
+package app.foka;
 
 import app.foka.model.foka.service.BloqueioService;
 import app.foka.model.foka.system.ArquivoHosts;
